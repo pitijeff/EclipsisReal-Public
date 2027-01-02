@@ -5,7 +5,7 @@ expect bugs.
 
 ## Play
 
-**[Download the launcher](https://github.com/pitijeff/EclipsisReal-Public/releases/download/launcher-v0.1.0/EclipsisLauncher.exe)**
+**[Download the launcher](https://github.com/pitijeff/EclipsisReal-Public/releases/download/launcher-v0.2.0/EclipsisLauncher.exe)**
 and open it. It downloads the game and keeps it up to date.
 
 Or **[download only the game](https://github.com/pitijeff/EclipsisReal-Public/releases/latest/download/EclipsisReal.exe)**.
